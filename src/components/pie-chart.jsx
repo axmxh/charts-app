@@ -1,10 +1,10 @@
 import React from 'react';
 import Charts from './charts';
 import * as V from 'victory';
-import * as data from '../orders-charts.json';
+import data from '../orders-charts.json';
 
 import { VictoryChart, VictoryTheme, VictoryPie, VictoryBar } from 'victory';
-import * as crossfilter from 'crossfilter';
+import crossfilter from 'crossfilter';
 
 
 class PieChart extends React.Component {

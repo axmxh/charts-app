@@ -8,7 +8,7 @@ import { BrowserRouter as Router } from 'react-router-dom';
 
 window.React = React
 render(
-    <Router basename={process.env.PUBLIC_URL}>
+    <Router basename={import.meta.env.BASE_URL}>
         <App />
     </Router>,
     document.getElementById("react-container")

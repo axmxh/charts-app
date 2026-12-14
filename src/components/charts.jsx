@@ -1,6 +1,6 @@
 import React from 'react';
-import * as crossfilter from 'crossfilter';
-import * as data from '../orders-charts.json';
+import crossfilter from 'crossfilter';
+import data from '../orders-charts.json';
 import PieChart from "./pie-chart";
 import BarChart from "./bar-chart";
 
